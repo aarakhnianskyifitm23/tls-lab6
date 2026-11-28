@@ -1,0 +1,98 @@
+{"ts": "2026-11-28T23:10:12.103Z", "level": "INFO", "event": "server.start", "host": "127.0.0.1", "port": 8443, "min_tls": "TLSv1.2", "mtls": false, "token_ttl": 5}
+{"ts": "2026-11-28T23:10:13.311Z", "level": "INFO", "event": "server.start", "host": "127.0.0.1", "port": 8444, "min_tls": "TLSv1.2", "mtls": false, "token_ttl": 300}
+{"ts": "2026-11-28T23:10:14.515Z", "level": "INFO", "event": "server.start", "host": "127.0.0.1", "port": 8445, "min_tls": "TLSv1.2", "mtls": true, "token_ttl": 300}
+{"ts": "2026-11-28T23:10:15.635Z", "level": "INFO", "event": "conn.open", "peer": "127.0.0.1:50374"}
+{"ts": "2026-11-28T23:10:15.637Z", "level": "INFO", "event": "tls.handshake", "peer": "127.0.0.1:50374", "tls_version": "TLSv1.3", "cipher": "TLS_AES_256_GCM_SHA384", "bits": 256, "client_cn": null}
+{"ts": "2026-11-28T23:10:15.637Z", "level": "INFO", "event": "conn.closed", "peer": "127.0.0.1:50374", "duration_ms": 2, "user": null}
+{"ts": "2026-11-28T23:10:15.676Z", "level": "INFO", "event": "conn.open", "peer": "127.0.0.2:39163"}
+{"ts": "2026-11-28T23:10:15.680Z", "level": "INFO", "event": "tls.handshake", "peer": "127.0.0.2:39163", "tls_version": "TLSv1.3", "cipher": "TLS_AES_256_GCM_SHA384", "bits": 256, "client_cn": null}
+{"ts": "2026-11-28T23:10:15.726Z", "level": "INFO", "event": "auth.ok", "peer": "127.0.0.2:39163", "user": "alice", "role": "user", "code": 200, "token_id": "9666df81", "expires_in": 5}
+{"ts": "2026-11-28T23:10:15.727Z", "level": "INFO", "event": "data.ok", "peer": "127.0.0.2:39163", "user": "alice", "code": 200, "bytes": 9, "sha256": "f2fbc3a893b63727"}
+{"ts": "2026-11-28T23:10:15.727Z", "level": "INFO", "event": "auth.logout", "peer": "127.0.0.2:39163", "user": "alice"}
+{"ts": "2026-11-28T23:10:15.727Z", "level": "INFO", "event": "conn.closed", "peer": "127.0.0.2:39163", "duration_ms": 51, "user": "alice"}
+{"ts": "2026-11-28T23:10:15.768Z", "level": "INFO", "event": "conn.open", "peer": "127.0.0.2:35017"}
+{"ts": "2026-11-28T23:10:15.771Z", "level": "INFO", "event": "tls.handshake", "peer": "127.0.0.2:35017", "tls_version": "TLSv1.3", "cipher": "TLS_AES_256_GCM_SHA384", "bits": 256, "client_cn": null}
+{"ts": "2026-11-28T23:10:15.805Z", "level": "INFO", "event": "auth.ok", "peer": "127.0.0.2:35017", "user": "alice", "role": "user", "code": 200, "token_id": "3668b1d1", "expires_in": 5}
+{"ts": "2026-11-28T23:10:15.812Z", "level": "INFO", "event": "data.ok", "peer": "127.0.0.2:35017", "user": "alice", "code": 200, "bytes": 147, "sha256": "0574097d88aa62cd"}
+{"ts": "2026-11-28T23:10:15.812Z", "level": "INFO", "event": "auth.logout", "peer": "127.0.0.2:35017", "user": "alice"}
+{"ts": "2026-11-28T23:10:15.812Z", "level": "INFO", "event": "conn.closed", "peer": "127.0.0.2:35017", "duration_ms": 44, "user": "alice"}
+{"ts": "2026-11-28T23:10:15.857Z", "level": "INFO", "event": "conn.open", "peer": "127.0.0.4:36923"}
+{"ts": "2026-11-28T23:10:15.860Z", "level": "INFO", "event": "tls.handshake", "peer": "127.0.0.4:36923", "tls_version": "TLSv1.3", "cipher": "TLS_AES_256_GCM_SHA384", "bits": 256, "client_cn": null}
+{"ts": "2026-11-28T23:10:15.895Z", "level": "WARNING", "event": "auth.fail", "peer": "127.0.0.4:36923", "user": "alice", "code": 401, "reason": "bad_password"}
+{"ts": "2026-11-28T23:10:15.904Z", "level": "INFO", "event": "conn.closed", "peer": "127.0.0.4:36923", "duration_ms": 46, "user": null}
+{"ts": "2026-11-28T23:10:15.948Z", "level": "INFO", "event": "conn.open", "peer": "127.0.0.4:60853"}
+{"ts": "2026-11-28T23:10:15.953Z", "level": "INFO", "event": "tls.handshake", "peer": "127.0.0.4:60853", "tls_version": "TLSv1.3", "cipher": "TLS_AES_256_GCM_SHA384", "bits": 256, "client_cn": null}
+{"ts": "2026-11-28T23:10:15.987Z", "level": "INFO", "event": "auth.ok", "peer": "127.0.0.4:60853", "user": "alice", "role": "user", "code": 200, "token_id": "fa5151f5", "expires_in": 5}
+{"ts": "2026-11-28T23:10:15.996Z", "level": "WARNING", "event": "data.bad_hmac", "peer": "127.0.0.4:60853", "user": "alice", "code": 400}
+{"ts": "2026-11-28T23:10:15.999Z", "level": "INFO", "event": "auth.logout", "peer": "127.0.0.4:60853", "user": "alice"}
+{"ts": "2026-11-28T23:10:15.999Z", "level": "INFO", "event": "conn.closed", "peer": "127.0.0.4:60853", "duration_ms": 50, "user": "alice"}
+{"ts": "2026-11-28T23:10:16.053Z", "level": "INFO", "event": "conn.open", "peer": "127.0.0.4:59595"}
+{"ts": "2026-11-28T23:10:16.057Z", "level": "INFO", "event": "tls.handshake", "peer": "127.0.0.4:59595", "tls_version": "TLSv1.3", "cipher": "TLS_AES_256_GCM_SHA384", "bits": 256, "client_cn": null}
+{"ts": "2026-11-28T23:10:16.097Z", "level": "INFO", "event": "auth.ok", "peer": "127.0.0.4:59595", "user": "alice", "role": "user", "code": 200, "token_id": "ef4888a9", "expires_in": 5}
+{"ts": "2026-11-28T23:10:16.100Z", "level": "WARNING", "event": "data.invalid_token", "peer": "127.0.0.4:59595", "user": "alice", "code": 401}
+{"ts": "2026-11-28T23:10:16.103Z", "level": "INFO", "event": "auth.logout", "peer": "127.0.0.4:59595", "user": "alice"}
+{"ts": "2026-11-28T23:10:16.103Z", "level": "INFO", "event": "conn.closed", "peer": "127.0.0.4:59595", "duration_ms": 50, "user": "alice"}
+{"ts": "2026-11-28T23:10:16.146Z", "level": "INFO", "event": "conn.open", "peer": "127.0.0.2:39767"}
+{"ts": "2026-11-28T23:10:16.149Z", "level": "INFO", "event": "tls.handshake", "peer": "127.0.0.2:39767", "tls_version": "TLSv1.3", "cipher": "TLS_AES_256_GCM_SHA384", "bits": 256, "client_cn": null}
+{"ts": "2026-11-28T23:10:16.183Z", "level": "INFO", "event": "auth.ok", "peer": "127.0.0.2:39767", "user": "alice", "role": "user", "code": 200, "token_id": "84b7b185", "expires_in": 5}
+{"ts": "2026-11-28T23:10:16.192Z", "level": "WARNING", "event": "acl.denied", "peer": "127.0.0.2:39767", "user": "alice", "role": "user", "op": "admin_stats", "code": 403}
+{"ts": "2026-11-28T23:10:16.195Z", "level": "INFO", "event": "auth.logout", "peer": "127.0.0.2:39767", "user": "alice"}
+{"ts": "2026-11-28T23:10:16.195Z", "level": "INFO", "event": "conn.closed", "peer": "127.0.0.2:39767", "duration_ms": 49, "user": "alice"}
+{"ts": "2026-11-28T23:10:16.241Z", "level": "INFO", "event": "conn.open", "peer": "127.0.0.2:59585"}
+{"ts": "2026-11-28T23:10:16.245Z", "level": "INFO", "event": "tls.handshake", "peer": "127.0.0.2:59585", "tls_version": "TLSv1.3", "cipher": "TLS_AES_256_GCM_SHA384", "bits": 256, "client_cn": null}
+{"ts": "2026-11-28T23:10:16.282Z", "level": "INFO", "event": "auth.ok", "peer": "127.0.0.2:59585", "user": "bob", "role": "admin", "code": 200, "token_id": "e2bee33e", "expires_in": 5}
+{"ts": "2026-11-28T23:10:16.288Z", "level": "INFO", "event": "admin.stats", "peer": "127.0.0.2:59585", "user": "bob", "code": 200}
+{"ts": "2026-11-28T23:10:16.291Z", "level": "INFO", "event": "auth.logout", "peer": "127.0.0.2:59585", "user": "bob"}
+{"ts": "2026-11-28T23:10:16.291Z", "level": "INFO", "event": "conn.closed", "peer": "127.0.0.2:59585", "duration_ms": 50, "user": "bob"}
+{"ts": "2026-11-28T23:10:16.338Z", "level": "INFO", "event": "conn.open", "peer": "127.0.0.5:43767"}
+{"ts": "2026-11-28T23:10:16.346Z", "level": "WARNING", "event": "tls.fail", "peer": "127.0.0.5:43767", "reason": "TLSV1_ALERT_UNKNOWN_CA", "detail": "[SSL: TLSV1_ALERT_UNKNOWN_CA] tlsv1 alert unknown ca (_ssl.c:1035)"}
+{"ts": "2026-11-28T23:10:16.346Z", "level": "INFO", "event": "conn.closed", "peer": "127.0.0.5:43767", "duration_ms": 8}
+{"ts": "2026-11-28T23:10:16.394Z", "level": "INFO", "event": "conn.open", "peer": "127.0.0.5:44299"}
+{"ts": "2026-11-28T23:10:16.398Z", "level": "WARNING", "event": "tls.fail", "peer": "127.0.0.5:44299", "reason": "SSLV3_ALERT_BAD_CERTIFICATE", "detail": "[SSL: SSLV3_ALERT_BAD_CERTIFICATE] ssl/tls alert bad certificate (_ssl.c:1035)"}
+{"ts": "2026-11-28T23:10:16.398Z", "level": "INFO", "event": "conn.closed", "peer": "127.0.0.5:44299", "duration_ms": 4}
+{"ts": "2026-11-28T23:10:16.445Z", "level": "INFO", "event": "conn.open", "peer": "127.0.0.5:45627"}
+{"ts": "2026-11-28T23:10:16.446Z", "level": "WARNING", "event": "tls.fail", "peer": "127.0.0.5:45627", "reason": "WRONG_VERSION_NUMBER", "detail": "[SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1035)"}
+{"ts": "2026-11-28T23:10:16.446Z", "level": "INFO", "event": "conn.closed", "peer": "127.0.0.5:45627", "duration_ms": 0}
+{"ts": "2026-11-28T23:10:16.511Z", "level": "INFO", "event": "conn.open", "peer": "127.0.0.5:52039"}
+{"ts": "2026-11-28T23:10:16.516Z", "level": "WARNING", "event": "tls.fail", "peer": "127.0.0.5:52039", "reason": "SSLV3_ALERT_CERTIFICATE_EXPIRED", "detail": "[SSL: SSLV3_ALERT_CERTIFICATE_EXPIRED] ssl/tls alert certificate expired (_ssl.c:1035)"}
+{"ts": "2026-11-28T23:10:16.516Z", "level": "INFO", "event": "conn.closed", "peer": "127.0.0.5:52039", "duration_ms": 4}
+{"ts": "2026-11-28T23:10:16.575Z", "level": "INFO", "event": "conn.open", "peer": "127.0.0.5:36577"}
+{"ts": "2026-11-28T23:10:16.576Z", "level": "WARNING", "event": "tls.fail", "peer": "127.0.0.5:36577", "reason": "UNEXPECTED_MESSAGE", "detail": "[SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1035)"}
+{"ts": "2026-11-28T23:10:16.577Z", "level": "INFO", "event": "conn.closed", "peer": "127.0.0.5:36577", "duration_ms": 1}
+{"ts": "2026-11-28T23:10:16.624Z", "level": "INFO", "event": "conn.open", "peer": "127.0.0.5:34907"}
+{"ts": "2026-11-28T23:10:16.630Z", "level": "WARNING", "event": "tls.fail", "peer": "127.0.0.5:34907", "reason": "PEER_DID_NOT_RETURN_A_CERTIFICATE", "detail": "[SSL: PEER_DID_NOT_RETURN_A_CERTIFICATE] peer did not return a certificate (_ssl.c:1035)"}
+{"ts": "2026-11-28T23:10:16.630Z", "level": "INFO", "event": "conn.closed", "peer": "127.0.0.5:34907", "duration_ms": 5}
+{"ts": "2026-11-28T23:10:16.676Z", "level": "INFO", "event": "conn.open", "peer": "127.0.0.2:37427"}
+{"ts": "2026-11-28T23:10:16.682Z", "level": "INFO", "event": "tls.handshake", "peer": "127.0.0.2:37427", "tls_version": "TLSv1.3", "cipher": "TLS_AES_256_GCM_SHA384", "bits": 256, "client_cn": "lab6-client"}
+{"ts": "2026-11-28T23:10:16.739Z", "level": "INFO", "event": "auth.ok", "peer": "127.0.0.2:37427", "user": "alice", "role": "user", "code": 200, "token_id": "3c136075", "expires_in": 300}
+{"ts": "2026-11-28T23:10:16.741Z", "level": "INFO", "event": "data.ok", "peer": "127.0.0.2:37427", "user": "alice", "code": 200, "bytes": 9, "sha256": "f2fbc3a893b63727"}
+{"ts": "2026-11-28T23:10:16.741Z", "level": "INFO", "event": "auth.logout", "peer": "127.0.0.2:37427", "user": "alice"}
+{"ts": "2026-11-28T23:10:16.741Z", "level": "INFO", "event": "conn.closed", "peer": "127.0.0.2:37427", "duration_ms": 64, "user": "alice"}
+{"ts": "2026-11-28T23:10:16.795Z", "level": "INFO", "event": "conn.open", "peer": "127.0.0.2:59763"}
+{"ts": "2026-11-28T23:10:16.799Z", "level": "INFO", "event": "tls.handshake", "peer": "127.0.0.2:59763", "tls_version": "TLSv1.2", "cipher": "ECDHE-RSA-AES256-GCM-SHA384", "bits": 256, "client_cn": null}
+{"ts": "2026-11-28T23:10:16.842Z", "level": "INFO", "event": "auth.ok", "peer": "127.0.0.2:59763", "user": "alice", "role": "user", "code": 200, "token_id": "1d53c404", "expires_in": 5}
+{"ts": "2026-11-28T23:10:16.842Z", "level": "INFO", "event": "data.ok", "peer": "127.0.0.2:59763", "user": "alice", "code": 200, "bytes": 9, "sha256": "f2fbc3a893b63727"}
+{"ts": "2026-11-28T23:10:16.842Z", "level": "INFO", "event": "auth.logout", "peer": "127.0.0.2:59763", "user": "alice"}
+{"ts": "2026-11-28T23:10:16.843Z", "level": "INFO", "event": "conn.closed", "peer": "127.0.0.2:59763", "duration_ms": 47, "user": "alice"}
+{"ts": "2026-11-28T23:10:16.892Z", "level": "INFO", "event": "conn.open", "peer": "127.0.0.3:45623"}
+{"ts": "2026-11-28T23:10:16.895Z", "level": "INFO", "event": "tls.handshake", "peer": "127.0.0.3:45623", "tls_version": "TLSv1.3", "cipher": "TLS_AES_256_GCM_SHA384", "bits": 256, "client_cn": null}
+{"ts": "2026-11-28T23:10:16.934Z", "level": "WARNING", "event": "auth.fail", "peer": "127.0.0.3:45623", "user": "bob", "code": 401, "reason": "bad_password"}
+{"ts": "2026-11-28T23:10:16.978Z", "level": "WARNING", "event": "auth.fail", "peer": "127.0.0.3:45623", "user": "bob", "code": 401, "reason": "bad_password"}
+{"ts": "2026-11-28T23:10:17.018Z", "level": "WARNING", "event": "auth.fail", "peer": "127.0.0.3:45623", "user": "bob", "code": 401, "reason": "bad_password"}
+{"ts": "2026-11-28T23:10:17.070Z", "level": "WARNING", "event": "auth.fail", "peer": "127.0.0.3:45623", "user": "bob", "code": 401, "reason": "bad_password"}
+{"ts": "2026-11-28T23:10:17.110Z", "level": "WARNING", "event": "auth.fail", "peer": "127.0.0.3:45623", "user": "bob", "code": 401, "reason": "bad_password"}
+{"ts": "2026-11-28T23:10:17.110Z", "level": "WARNING", "event": "auth.locked", "peer": "127.0.0.3:45623", "user": "bob", "scope": "user", "lock_seconds": 60}
+{"ts": "2026-11-28T23:10:17.110Z", "level": "WARNING", "event": "auth.locked", "peer": "127.0.0.3:45623", "user": "bob", "scope": "ip", "lock_seconds": 60}
+{"ts": "2026-11-28T23:10:17.111Z", "level": "WARNING", "event": "auth.blocked", "peer": "127.0.0.3:45623", "user": "bob", "code": 429, "retry_after": 60}
+{"ts": "2026-11-28T23:10:17.111Z", "level": "WARNING", "event": "auth.blocked", "peer": "127.0.0.3:45623", "user": "bob", "code": 429, "retry_after": 60}
+{"ts": "2026-11-28T23:10:17.111Z", "level": "INFO", "event": "conn.closed", "peer": "127.0.0.3:45623", "duration_ms": 219, "user": null}
+{"ts": "2026-11-28T23:10:17.162Z", "level": "INFO", "event": "conn.open", "peer": "127.0.0.3:35919"}
+{"ts": "2026-11-28T23:10:17.166Z", "level": "INFO", "event": "tls.handshake", "peer": "127.0.0.3:35919", "tls_version": "TLSv1.3", "cipher": "TLS_AES_256_GCM_SHA384", "bits": 256, "client_cn": null}
+{"ts": "2026-11-28T23:10:17.166Z", "level": "WARNING", "event": "auth.blocked", "peer": "127.0.0.3:35919", "user": "bob", "code": 429, "retry_after": 60}
+{"ts": "2026-11-28T23:10:17.211Z", "level": "INFO", "event": "conn.closed", "peer": "127.0.0.3:35919", "duration_ms": 49, "user": null}
+{"ts": "2026-11-28T23:10:17.267Z", "level": "INFO", "event": "conn.open", "peer": "127.0.0.2:41793"}
+{"ts": "2026-11-28T23:10:17.273Z", "level": "INFO", "event": "tls.handshake", "peer": "127.0.0.2:41793", "tls_version": "TLSv1.3", "cipher": "TLS_AES_256_GCM_SHA384", "bits": 256, "client_cn": null}
+{"ts": "2026-11-28T23:10:17.312Z", "level": "INFO", "event": "auth.ok", "peer": "127.0.0.2:41793", "user": "alice", "role": "user", "code": 200, "token_id": "793d0f5b", "expires_in": 5}
+{"ts": "2026-11-28T23:10:25.316Z", "level": "WARNING", "event": "data.token_expired", "peer": "127.0.0.2:41793", "user": "alice", "code": 401}
+{"ts": "2026-11-28T23:10:25.319Z", "level": "INFO", "event": "auth.logout", "peer": "127.0.0.2:41793", "user": "alice"}
+{"ts": "2026-11-28T23:10:25.319Z", "level": "INFO", "event": "conn.closed", "peer": "127.0.0.2:41793", "duration_ms": 8052, "user": "alice"}
