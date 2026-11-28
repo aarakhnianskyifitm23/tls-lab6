@@ -1,0 +1,10 @@
+{
+  "alice": {
+    "role": "user",
+    "hash": "scrypt$16384$8$1$LSDNR6QBa/YOciKl2tFK3g==$vX4hpTVlK+vH0RbhfL/+XP8Q6WDfaQ86DQE+0PUYLA0="
+  },
+  "bob": {
+    "role": "admin",
+    "hash": "scrypt$16384$8$1$GBLNwAqwCp1r9yajhWpoeg==$5BrKiyLF4qP39mF3+FaJN3TCYQSY7Vgo3BWrij3uK+U="
+  }
+}
