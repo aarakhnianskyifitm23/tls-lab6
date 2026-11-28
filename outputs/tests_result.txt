@@ -1,0 +1,26 @@
+test_bad_json (test_tls.TestAuth.test_bad_json) ... ok
+test_bad_password_same_message_for_unknown_user (test_tls.TestAuth.test_bad_password_same_message_for_unknown_user) ... ok
+test_data_before_auth (test_tls.TestAuth.test_data_before_auth) ... ok
+test_file_roundtrip (test_tls.TestAuth.test_file_roundtrip) ... ok
+test_good_login_and_signed_echo (test_tls.TestAuth.test_good_login_and_signed_echo) ... ok
+test_lockout_and_unlock (test_tls.TestAuth.test_lockout_and_unlock) ... ok
+test_roles (test_tls.TestAuth.test_roles) ... ok
+test_tampered_hmac_and_bad_token (test_tls.TestAuth.test_tampered_hmac_and_bad_token) ... ok
+test_token_expiry (test_tls.TestAuth.test_token_expiry) ... ok
+test_token_not_valid_on_other_connection (test_tls.TestAuth.test_token_not_valid_on_other_connection) ... ok
+test_analyzer_detects_anomalies (test_tls.TestLogsAndStorage.test_analyzer_detects_anomalies) ... ok
+test_event_log_masks_fields (test_tls.TestLogsAndStorage.test_event_log_masks_fields) ... ok
+test_no_secrets_in_log (test_tls.TestLogsAndStorage.test_no_secrets_in_log) ... ok
+test_password_hashes_salted (test_tls.TestLogsAndStorage.test_password_hashes_salted) ... ok
+test_expired_cert_rejected (test_tls.TestTLS.test_expired_cert_rejected) ... ok
+test_handshake_params (test_tls.TestTLS.test_handshake_params) ... ok
+test_hostname_mismatch_rejected (test_tls.TestTLS.test_hostname_mismatch_rejected) ... ok
+test_mtls (test_tls.TestTLS.test_mtls) ... ok
+test_old_tls_rejected (test_tls.TestTLS.test_old_tls_rejected) ... ok
+test_plain_connection_rejected_and_logged (test_tls.TestTLS.test_plain_connection_rejected_and_logged) ... ok
+test_unknown_ca_rejected (test_tls.TestTLS.test_unknown_ca_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 7.718s
+
+OK
