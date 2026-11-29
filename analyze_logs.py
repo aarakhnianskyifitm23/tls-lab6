@@ -13,7 +13,8 @@ import sys
 
 CERT_REASONS = ("UNKNOWN_CA", "BAD_CERTIFICATE", "CERTIFICATE_EXPIRED", "CERTIFICATE_UNKNOWN", "CERTIFICATE_VERIFY",
                 "CERTIFICATE_REQUIRED", "PEER_DID_NOT_RETURN_A_CERTIFICATE", "HANDSHAKE_FAILURE")
-PLAIN_REASONS = ("WRONG_VERSION_NUMBER", "HTTP_REQUEST", "UNSUPPORTED_PROTOCOL", "NO_PROTOCOLS_AVAILABLE")
+PLAIN_REASONS = ("WRONG_VERSION_NUMBER", "HTTP_REQUEST", "UNSUPPORTED_PROTOCOL", "NO_PROTOCOLS_AVAILABLE",
+                 "RECORD_LAYER_FAILURE")  # залежить від версії OpenSSL: відкритий текст у TLS-порт
 OLD_TLS = ("TLSv1", "TLSv1.1", "SSLv3", "SSLv2")
 
 
@@ -72,7 +73,7 @@ def analyze(ev, threshold=3):
         add("ВИСОКИЙ", f"{n_cert} збоїв TLS через сертифікати (невідомий CA / недійсний / прострочений / немає клієнтського): " +
             ", ".join(f"{r}={n}" for r, n in tls_fail.items() if any(k in str(r).upper() for k in CERT_REASONS)))
     if n_plain:
-        add("СЕРЕДНІЙ", f"{n_plain} спроб підключення без TLS або зі старою версією протоколу (WRONG_VERSION_NUMBER тощо)")
+        add("СЕРЕДНІЙ", f"{n_plain} спроб підключення без TLS або зі старою версією протоколу (WRONG_VERSION_NUMBER / RECORD_LAYER_FAILURE тощо)")
     other = sum(tls_fail.values()) - n_cert - n_plain
     if other:
         add("НИЗЬКИЙ", f"{other} інших збоїв TLS: " + ", ".join(f"{r}={n}" for r, n in tls_fail.items()
