@@ -49,7 +49,8 @@ class Base(unittest.TestCase):
 
     def events(self):
         time.sleep(0.15)
-        return [json.loads(l) for l in open(self.log, encoding="utf-8")]
+        with open(self.log, encoding="utf-8") as f:
+            return [json.loads(l) for l in f]
 
 
 class TestTLS(Base):
@@ -77,7 +78,14 @@ class TestTLS(Base):
         except OSError:
             pass
         c.close()
-        self.assertTrue(any(e["event"] == "tls.fail" and "WRONG_VERSION" in e["reason"] for e in self.events()))
+        # причина залежить від версії OpenSSL (WRONG_VERSION_NUMBER, RECORD_LAYER_FAILURE, HTTP_REQUEST ...);
+        # запис робить потік сервера, тому коротко чекаємо на його появу
+        plain = ("WRONG_VERSION", "RECORD_LAYER_FAILURE", "HTTP_REQUEST", "UNKNOWN_PROTOCOL", "PROTOCOL")
+        for _ in range(20):
+            ev = self.events()
+            if any(e["event"] == "tls.fail" and any(x in e["reason"] for x in plain) for e in ev):
+                break
+        self.assertTrue(any(e["event"] == "tls.fail" and any(x in e["reason"] for x in plain) for e in ev))
 
     def test_old_tls_rejected(self):
         c = client.TLSClient("127.0.0.1", self.srv.port, ca=f"{self.certs}/ca.crt")
